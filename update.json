@@ -1,0 +1,8 @@
+{
+  "versionCode": 51,
+  "versionName": "1.49",
+  "notes": "1. 设置页新增「检查更新」：点一下检查，有新版弹窗确认后直接更新\n2. APK 版：下载安装包后自动打开系统安装界面\n3. 网页版：下载后自动切换成新版，不用手动保存文件",
+  "apkFile": "kkkguo-v1.49.apk",
+  "htmlFile": "kkkguo-web-v1.49.html",
+  "publishedAt": "2027-01-01"
+}
